@@ -1,12 +1,8 @@
 name: Waka Readme
 
 on:
-  # Paused 2026-12-11: WakaTime API keys became write-only on 2026-11-01
-  # (403 "API Keys are only for plugins" on stats endpoints). A rotated
-  # API key does not fix this. Re-enable after setting a WakaTime OAuth
-  # access token (https://wakatime.com/oauth) as WAKATIME_API_KEY secret.
-  # schedule:
-  #   - cron: '0 0 * * *'  # Runs daily at midnight UTC
+  schedule:
+    - cron: '0 0 * * *'  # Runs daily at midnight UTC
   workflow_dispatch:  # Allows manual trigger
 
 jobs:
