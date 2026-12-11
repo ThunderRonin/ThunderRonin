@@ -38,6 +38,16 @@ I work on problems that don't have a Stack Overflow answer yet: financial ledger
 
 </div>
 
+## ⏱️ WakaTime Stats
+
+<!--START_SECTION:waka-->
+
+```txt
+No activity tracked
+```
+
+<!--END_SECTION:waka-->
+
 ## Current focus
 
 - Backend & AI systems in production, and the infrastructure that keeps them boring.

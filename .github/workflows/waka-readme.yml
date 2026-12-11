@@ -1,12 +1,8 @@
 name: Waka Readme
 
 on:
-  # Disabled 2026-12-11: WakaTime API returns 403 FORBIDDEN on every run
-  # since 2026-11-01 (last success). Re-enable the schedule below after
-  # rotating the WAKATIME_API_KEY secret, and restore the
-  # <!--START_SECTION:waka--> block in README.md before dispatching.
-  # schedule:
-  #   - cron: '0 0 * * *'  # Runs daily at midnight UTC
+  schedule:
+    - cron: '0 0 * * *'  # Runs daily at midnight UTC
   workflow_dispatch:  # Allows manual trigger
 
 jobs:
