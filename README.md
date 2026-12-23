@@ -43,11 +43,11 @@ I work on problems that don't have a Stack Overflow answer yet: financial ledger
 <!--START_SECTION:waka-->
 
 ```txt
-PowerShell    1 hr 34 mins          ██████░░░░░░░░░░░░░░░░░░░   24.46 %
-TypeScript    1 hr 20 mins          █████▒░░░░░░░░░░░░░░░░░░░   20.84 %
-Other         52 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.53 %
-JavaScript    30 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 %
-YAML          27 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.02 %
+TypeScript    1 hr 37 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.27 %
+Other         1 hr 35 mins          █████▒░░░░░░░░░░░░░░░░░░░   20.73 %
+PowerShell    1 hr 34 mins          █████░░░░░░░░░░░░░░░░░░░░   20.65 %
+YAML          32 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.17 %
+JavaScript    31 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.79 %
 ```
 
 <!--END_SECTION:waka-->
