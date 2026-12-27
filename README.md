@@ -43,11 +43,11 @@ I work on problems that don't have a Stack Overflow answer yet: financial ledger
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript    1 hr 50 mins          █████▓░░░░░░░░░░░░░░░░░░░   23.18 %
-Other         1 hr 26 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.13 %
-Markdown      1 hr 5 mins           ███▒░░░░░░░░░░░░░░░░░░░░░   13.73 %
-JSON          41 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.69 %
-Bash          40 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 %
+TypeScript   1 hr 50 mins          ███████░░░░░░░░░░░░░░░░░░   27.96 %
+Other        1 hr 23 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.04 %
+Markdown     55 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.01 %
+JSON         40 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.32 %
+Bash         40 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.29 %
 ```
 
 <!--END_SECTION:waka-->
